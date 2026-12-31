@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#092b40" />
+    <meta name="description" content="Jaga keseimbangan di atas kayu yang oleng. Berapa lama kamu bisa bertahan?" />
+    <title>Kayu Oleng — Jangan Sampai Nyemplung!</title>
+  </head>
+  <body>
+    <main id="game">
+      <div class="hud">
+        <div class="brand"><span class="brand-mark">〰</span><span>KAYU<br /><b>OLENG</b></span></div>
+        <div class="score-box"><small>WAKTU BERTAHAN</small><strong id="score">0.0<span> dtk</span></strong></div>
+        <div class="best-box"><small>REKOR TERBAIK</small><strong id="best">0.0<span> dtk</span></strong></div>
+      </div>
+      <div id="stage" aria-label="Arena permainan 3D"></div>
+      <div class="tip" id="tip">← TAHAN KIRI <i>•</i> TAHAN KANAN →</div>
+      <div class="touch-controls" aria-label="Kontrol keseimbangan">
+        <button id="left" aria-label="Tahan ke kiri">◀</button>
+        <button id="right" aria-label="Tahan ke kanan">▶</button>
+      </div>
+      <section class="overlay" id="overlay">
+        <div class="dialog">
+          <div class="eyebrow">TANTANGAN KESEIMBANGAN</div>
+          <h1 id="headline">JANGAN<br /><em>NYEMPLUNG!</em></h1>
+          <p id="message">Kayunya bergoyang, airnya menunggu. Jaga badan tetap seimbang dan bertahan selama mungkin.</p>
+          <div class="howto"><span>◀</span><span>TEKAN & TAHAN</span><span>▶</span></div>
+          <button class="start-button" id="start">MULAI MAIN <span>↗</span></button>
+          <small class="footnote">Bisa dimainkan dengan tombol keyboard A / D atau ← / →</small>
+        </div>
+      </section>
+      <div class="water-splash" id="splash" aria-hidden="true">BYURR!</div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
